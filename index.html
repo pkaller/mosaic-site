@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mosaic Capital — msc.xyz</title>
+  <meta name="description" content="Mosaic Capital — CIMA-regulated digital asset management firm. Options income, lending, spot trading, and fund management for crypto foundations and institutions." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <svg class="logo-svg" viewBox="0 0 178 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mosaic Capital">
+        <rect x="7" y="0" width="5" height="5" fill="white"/>
+        <rect x="14" y="0" width="5" height="5" fill="white"/>
+        <rect x="0" y="7" width="5" height="5" fill="white"/>
+        <rect x="7" y="7" width="5" height="5" fill="white"/>
+        <rect x="14" y="7" width="5" height="5" fill="white"/>
+        <rect x="21" y="7" width="5" height="5" fill="white"/>
+        <rect x="0" y="14" width="5" height="5" fill="white"/>
+        <rect x="7" y="14" width="5" height="5" fill="white"/>
+        <rect x="14" y="14" width="5" height="5" fill="white"/>
+        <rect x="21" y="14" width="5" height="5" fill="white"/>
+        <rect x="7" y="21" width="5" height="5" fill="white"/>
+        <rect x="14" y="21" width="5" height="5" fill="white"/>
+        <text x="36" y="20" font-family="'Inter',-apple-system,sans-serif" font-size="20" font-weight="800" fill="white" letter-spacing="0.5">MOSAIC</text>
+        <text x="163" y="9" font-family="'Inter',sans-serif" font-size="7" font-weight="400" fill="white">&#8482;</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#options">Options</a></li>
+      <li><a href="#rfq">RFQ</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="dashboard.html" class="nav-dash">Dashboard &#8599;</a></li>
+      <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      CIMA Regulated &middot; SEC Registered RIA &middot; Cayman Islands
+    </div>
+    <div class="hero-text">
+      <span class="eyebrow">Options &middot; Lending &middot; Spot Trading &middot; Fund Management</span>
+      <h1>Institutional Digital Asset<br/><span class="hero-accent">Management.</span></h1>
+      <p>We run options income programs, lending facilities, and spot trading desks for crypto foundations and institutions &mdash; with full transparency, institutional execution, and regulatory oversight.</p>
+      <div class="hero-actions">
+        <a href="dashboard.html" class="btn-fill">Live Dashboard</a>
+        <a href="#programs" class="btn-line">Our Programs</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM METRICS -->
+<section id="metrics" class="section s-cream" style="padding:56px 0">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:24px;text-align:center" class="metrics-grid">
+      <div>
+        <div style="font-size:2rem;font-weight:800;color:var(--blue);letter-spacing:-1px">$233M+</div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-top:4px;font-weight:500">Total AUM</div>
+      </div>
+      <div>
+        <div style="font-size:2rem;font-weight:800;color:var(--blue);letter-spacing:-1px">$80M+</div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-top:4px;font-weight:500">Notional Executed</div>
+      </div>
+      <div>
+        <div style="font-size:2rem;font-weight:800;color:var(--blue);letter-spacing:-1px">3&ndash;5%</div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-top:4px;font-weight:500">Monthly Premium Target</div>
+      </div>
+      <div>
+        <div style="font-size:2rem;font-weight:800;color:var(--blue);letter-spacing:-1px">CIMA</div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-top:4px;font-weight:500">Regulated &middot; Cayman Islands</div>
+      </div>
+      <div>
+        <div style="font-size:2rem;font-weight:800;color:var(--blue);letter-spacing:-1px">SEC</div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-top:4px;font-weight:500">US Registered RIA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section s-white">
+  <div class="container">
+    <div class="about-layout">
+      <div class="about-left">
+        <span class="label">About</span>
+        <h2>Institutional grade.<br/>Foundation focused.</h2>
+        <p>Mosaic Capital gives crypto foundations and institutions access to the same investment infrastructure as the world's largest sovereign funds &mdash; options income, lending, spot execution, and multi-strategy fund management, all within regulated, bankruptcy-remote structures.</p>
+        <a href="#team" class="text-link">Meet the team &rarr;</a>
+      </div>
+      <div class="about-right">
+        <div class="pillar fade-up">
+          <span class="pillar-n">01</span>
+          <div>
+            <strong>Simple, Flexible Structure</strong>
+            <p>Easy to set up via master lending agreements. Bankruptcy-remote segregated structures are available where required.</p>
+          </div>
+        </div>
+        <div class="pillar fade-up">
+          <span class="pillar-n">02</span>
+          <div>
+            <strong>Full-Service Trading Desk</strong>
+            <p>Options income, lending facilities, and best-execution spot trading &mdash; all from a single institutional counterparty.</p>
+          </div>
+        </div>
+        <div class="pillar fade-up">
+          <span class="pillar-n">03</span>
+          <div>
+            <strong>Full Transparency</strong>
+            <p>Same-day position reports. Assets remain actively traded by brokers &mdash; no idle custody, full visibility.</p>
+          </div>
+        </div>
+        <div class="pillar fade-up">
+          <span class="pillar-n">04</span>
+          <div>
+            <strong>Fully Aligned Fees</strong>
+            <p>We only earn when you earn. Fees are charged on generated yield only &mdash; zero cost unless the program produces income.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT PROGRAMS -->
+<section id="programs" class="section s-cream">
+  <div class="container">
+    <span class="label">Investment Programs</span>
+    <h2>Managed funds &amp;<br/>trading accounts.</h2>
+    <p class="section-intro">Mosaic operates a Cayman SPC with segregated portfolios, each designed for a specific strategy or client mandate. All funds are custody-segregated with institutional-grade infrastructure.</p>
+
+    <div class="programs-grid">
+      <!-- Founders Fund -->
+      <div class="prog-card prog-featured fade-up">
+        <div class="prog-badge">Flagship</div>
+        <h3>Founders Fund</h3>
+        <p class="prog-subtitle">Series 1 &amp; Series 2 &mdash; Multi-Strategy Digital Asset Fund</p>
+        <p>Mosaic Founders Fund is our flagship multi-strategy vehicle, structured as segregated portfolios within the Cayman SPC. Series 1 targets institutional allocators with a $100M capacity; Series 2 provides access for smaller qualified investors.</p>
+        <div class="prog-details">
+          <div class="prog-stat">
+            <span class="prog-stat-v">$100M</span>
+            <span class="prog-stat-l">Series 1 Capacity</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">Multi-Strategy</span>
+            <span class="prog-stat-l">Options, Lending, Yield</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">Quarterly</span>
+            <span class="prog-stat-l">Reporting &amp; Distributions</span>
+          </div>
+        </div>
+        <ul class="prog-features">
+          <li>Covered call and collar overlay on core token positions</li>
+          <li>Lending facility for additional yield generation</li>
+          <li>Spot trading desk for rebalancing and tactical allocation</li>
+          <li>US Treasury and high-yield private credit allocation</li>
+          <li>Quarterly board reporting and full audit trail</li>
+        </ul>
+      </div>
+
+      <!-- Trading Accounts -->
+      <div class="prog-card fade-up">
+        <div class="prog-badge">Managed</div>
+        <h3>Trading Accounts</h3>
+        <p>Separately managed accounts for foundations and institutions that want direct control with institutional execution. Each account is a segregated portfolio with custom IPS, strategy parameters, and reporting.</p>
+        <div class="prog-details">
+          <div class="prog-stat">
+            <span class="prog-stat-v">Custom</span>
+            <span class="prog-stat-l">Strategy &amp; IPS</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">Segregated</span>
+            <span class="prog-stat-l">Portfolio Structure</span>
+          </div>
+        </div>
+        <div class="tags" style="margin-top:20px">
+          <span>Options Income</span><span>Lending</span><span>Spot Trading</span><span>Custom IPS</span>
+        </div>
+      </div>
+
+      <!-- Protos Fund -->
+      <div class="prog-card fade-up">
+        <div class="prog-badge">Active</div>
+        <h3>Protos Cryptocurrency Fund</h3>
+        <p>Actively managed cryptocurrency fund with a track record since 2017. Focuses on fundamental crypto asset selection combined with systematic options overlay for income generation.</p>
+        <div class="prog-details">
+          <div class="prog-stat">
+            <span class="prog-stat-v">$6M</span>
+            <span class="prog-stat-l">Current AUM</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">2017</span>
+            <span class="prog-stat-l">Inception</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPC Funds -->
+      <div class="prog-card fade-up">
+        <div class="prog-badge">Launching</div>
+        <h3>SPC &mdash; BTC &amp; USDC Funds</h3>
+        <p>Single-asset segregated portfolios for focused exposure. The BTC Fund runs covered call overlays on Bitcoin; the USDC Fund deploys into lending and yield strategies on stablecoins.</p>
+        <div class="prog-details">
+          <div class="prog-stat">
+            <span class="prog-stat-v">$10M</span>
+            <span class="prog-stat-l">Target per Fund</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">BTC + USDC</span>
+            <span class="prog-stat-l">Focused Strategies</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Treasury Fund -->
+      <div class="prog-card fade-up">
+        <div class="prog-badge">Active</div>
+        <h3>Treasury Fund</h3>
+        <p>Conservative fund holding US Treasury assets, high-grade private credit, and institutional-grade stablecoin yield. Designed as a safe haven allocation within the broader Mosaic fund ecosystem.</p>
+        <div class="prog-details">
+          <div class="prog-stat">
+            <span class="prog-stat-v">$100M</span>
+            <span class="prog-stat-l">AUM</span>
+          </div>
+          <div class="prog-stat">
+            <span class="prog-stat-v">Conservative</span>
+            <span class="prog-stat-l">Risk Profile</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section s-white">
+  <div class="container">
+    <span class="label">Services</span>
+    <h2>Full-service.<br/>Foundation-built.</h2>
+
+    <div class="services-grid">
+      <!-- Featured: Options -->
+      <div class="svc-card svc-featured fade-up">
+        <span class="svc-num">01</span>
+        <h3>Listed Options &amp; Derivatives via RFQ</h3>
+        <p>Our core offering. Systematic covered call and collar programs, executed exclusively via Request for Quote &mdash; delivering institutional best execution, documented audit trails, and consistent premium income.</p>
+        <ul>
+          <li>Covered calls, cash-secured puts, protective collars</li>
+          <li>RFQ broadcast to all top market makers &mdash; even for smaller tokens</li>
+          <li>Strikes 20&ndash;50% above spot, actively managed and rolled</li>
+          <li>Same-day position reports for every trade</li>
+        </ul>
+      </div>
+
+      <!-- Lending - NEW -->
+      <div class="svc-card fade-up">
+        <span class="svc-num">02</span>
+        <h3>Lending &amp; Yield</h3>
+        <p>Institutional lending programs that generate yield on idle assets. We deploy into vetted DeFi protocols, institutional counterparties, and structured credit &mdash; all within risk-managed, bankruptcy-remote frameworks.</p>
+        <ul class="svc-list">
+          <li>Institutional counterparty lending with full collateralization</li>
+          <li>DeFi yield strategies across audited protocols</li>
+          <li>Structured credit and private lending facilities</li>
+          <li>Risk-managed with real-time exposure monitoring</li>
+        </ul>
+      </div>
+
+      <!-- Spot Trading - NEW -->
+      <div class="svc-card fade-up">
+        <span class="svc-num">03</span>
+        <h3>Spot Trading &amp; Execution</h3>
+        <p>Best-execution spot trading desk for foundations and institutions. Whether rebalancing a treasury, executing a distribution, or building a position &mdash; we apply institutional discipline to every trade.</p>
+        <ul class="svc-list">
+          <li>VWAP, TWAP, and competitive RFQ across multiple venues</li>
+          <li>Large block execution with minimised market impact</li>
+          <li>Algorithmic and OTC execution channels</li>
+          <li>Full post-trade reporting and audit documentation</li>
+        </ul>
+      </div>
+
+      <!-- Foundation Asset Management -->
+      <div class="svc-card fade-up">
+        <span class="svc-num">04</span>
+        <h3>Foundation Asset Management</h3>
+        <p>End-to-end portfolio management layered around the options program &mdash; IPS design, multi-asset allocation, liquidity planning, and quarterly board reporting.</p>
+      </div>
+
+      <!-- Digital Asset Management -->
+      <div class="svc-card fade-up">
+        <span class="svc-num">05</span>
+        <h3>Digital Asset Management</h3>
+        <p>US Treasury assets, high-yield private credit, and DeFi yield &mdash; all within regulated, bankruptcy-remote structures.</p>
+      </div>
+
+      <!-- Governance Advisory -->
+      <div class="svc-card fade-up">
+        <span class="svc-num">06</span>
+        <h3>Governance Advisory</h3>
+        <p>Board education, IPS review, and fiduciary training for foundation trustees and investment committees.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPTIONS -->
+<section id="options" class="section s-blue">
+  <div class="container">
+    <span class="label light">Options Strategy</span>
+    <div class="options-header">
+      <h2 class="light">Yield through options.<br/>Not risk.</h2>
+      <p class="light">Our covered call program targets 3&ndash;5% monthly premium on deployed capital &mdash; directly supporting distribution requirements without liquidating the core position.</p>
+    </div>
+    <div class="strat-grid">
+      <div class="strat-card">
+        <span class="strat-n">01</span>
+        <h4>Covered Calls</h4>
+        <p>Sell OTM calls against your token holdings. Strikes set 20&ndash;50% above spot, actively managed and rolled for consistent premium income.</p>
+        <div class="tags"><span>Income</span><span>Low Risk</span></div>
+      </div>
+      <div class="strat-card">
+        <span class="strat-n">02</span>
+        <h4>Cash-Secured Puts</h4>
+        <p>Collect premium while waiting for quality entries. If assigned, acquire assets at a discount. If not, keep the premium.</p>
+        <div class="tags"><span>Income</span><span>Quality Bias</span></div>
+      </div>
+      <div class="strat-card">
+        <span class="strat-n">03</span>
+        <h4>Protective Collars</h4>
+        <p>Fund downside protection through call sales. Define risk without triggering taxable disposition of appreciated assets.</p>
+        <div class="tags"><span>Protection</span><span>Tax-Efficient</span></div>
+      </div>
+      <div class="strat-card">
+        <span class="strat-n">04</span>
+        <h4>Best Execution Spot Sales</h4>
+        <p>Need to sell? We apply the same RFQ discipline to spot &mdash; VWAP, TWAP, and competitive quotes from multiple venues to minimise market impact.</p>
+        <div class="tags"><span>VWAP/TWAP</span><span>Best Execution</span></div>
+      </div>
+    </div>
+    <div class="options-metrics">
+      <div class="om">
+        <span class="om-v">3&ndash;5%</span>
+        <span class="om-l">Monthly premium target on deployed capital</span>
+      </div>
+      <div class="om">
+        <span class="om-v">30&ndash;45 DTE</span>
+        <span class="om-l">Target option duration</span>
+      </div>
+      <div class="om">
+        <span class="om-v">Delta-Neutral</span>
+        <span class="om-l">Risk-managed positioning</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RFQ -->
+<section id="rfq" class="section s-white">
+  <div class="container">
+    <span class="label">Execution</span>
+    <h2>How we trade:<br/>The RFQ process.</h2>
+    <p class="section-intro">Every options trade is executed via Request for Quote &mdash; the institutional standard that ensures best pricing, documented audit trails, and full transparency on every fill.</p>
+    <div class="rfq-steps">
+      <div class="rfq-step">
+        <span class="step-n">01</span>
+        <h4>Strategy Selection</h4>
+        <p>Strike, expiry, and size determined by client IPS and income objectives.</p>
+      </div>
+      <div class="rfq-step">
+        <span class="step-n">02</span>
+        <h4>RFQ Broadcast</h4>
+        <p>Request sent simultaneously to all leading market makers &mdash; ensuring competitive quotes even for smaller or less liquid tokens.</p>
+      </div>
+      <div class="rfq-step">
+        <span class="step-n">03</span>
+        <h4>Quote Competition</h4>
+        <p>3&ndash;8 dealers compete, driving tighter spreads than open-market execution. All quotes time-stamped.</p>
+      </div>
+      <div class="rfq-step">
+        <span class="step-n">04</span>
+        <h4>Best Execution Fill</h4>
+        <p>Best quote selected and executed. Full record of competing quotes retained for audit.</p>
+      </div>
+      <div class="rfq-step">
+        <span class="step-n">05</span>
+        <h4>Post-Trade Report</h4>
+        <p>Same-day position report for every trade: strike, expiry, premium received, and P&amp;L impact.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section s-cream">
+  <div class="container">
+    <span class="label">Team</span>
+    <h2>Built by veterans.</h2>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <img src="pk.jpg" alt="Philipp Kallerhoff" class="team-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="team-avatar-fallback" style="display:none">PK</div>
+        </div>
+        <div class="team-body">
+          <h4>Philipp Kallerhoff</h4>
+          <span class="team-role">Co-Founder &amp; Managing Director</span>
+          <p>PhD Computational Neuroscience. 20+ years in asset management. Former Director at Vontobel Asset Management, co-founder and MD of Protos Asset Management.</p>
+          <div class="tags">
+            <span>Quantitative</span><span>Machine Learning</span><span>Asset Management</span>
+          </div>
+          <a href="https://www.linkedin.com/in/philipp-kallerhoff-50a96b12/" class="team-linkedin" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo-wrap">
+          <img src="pb.jpg" alt="Phil Blows" class="team-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+          <div class="team-avatar-fallback" style="display:none">PB</div>
+        </div>
+        <div class="team-body">
+          <h4>Phil Blows</h4>
+          <span class="team-role">Co-Founder &amp; CIO</span>
+          <p>19 years across derivatives, fintech, and DeFi. Head of Trading at Moneycorp, institutional derivatives at Continental Capital, CEO of AQRU plc. Author of <em>The Money Triangle</em>.</p>
+          <div class="tags">
+            <span>Options</span><span>DeFi</span><span>FX</span>
+          </div>
+          <a href="https://www.linkedin.com/in/philipblows/" class="team-linkedin" target="_blank" rel="noopener">LinkedIn &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="section s-blue">
+  <div class="container">
+    <span class="label light">Research</span>
+    <h2 class="light">Thought leadership.</h2>
+    <div class="research-grid">
+      <div class="res-card res-featured">
+        <span class="res-tag">White Paper</span>
+        <h3>Treasury Strategy: Options Overlay</h3>
+        <p>How systematic covered call writing &mdash; executed via RFQ &mdash; can generate consistent premium income for token treasuries without requiring the sale of core assets.</p>
+        <a href="treasury.html" class="btn-fill-sm">Read Paper &rarr;</a>
+      </div>
+      <div class="res-card">
+        <span class="res-tag">Brief</span>
+        <h3>Why RFQ Beats Open-Market Execution</h3>
+        <p>How simultaneous competitive quoting across all major market makers consistently delivers tighter spreads and better fills than open-market options orders.</p>
+        <a href="brief-rfq.html" class="btn-fill-sm" style="margin-top:20px">Read Brief &rarr;</a>
+      </div>
+      <div class="res-card">
+        <span class="res-tag">Brief</span>
+        <h3>Deploy 5%. Target 60% Annual Return on Deployed Capital.</h3>
+        <p>Keep 5% of treasury holdings deployed in covered calls at all times. At 3&ndash;5% monthly premium on that capital, the deployed tranche targets a 60% annualised return &mdash; generating 1.8&ndash;3% yield on the total portfolio.</p>
+        <a href="brief-5pct.html" class="btn-fill-sm" style="margin-top:20px">Read Brief &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section s-cream">
+  <div class="container">
+    <div class="contact-layout">
+      <div class="contact-left">
+        <span class="label">Contact</span>
+        <h2>Start the conversation.</h2>
+        <p>Initial consultations are complimentary. We'll review your current portfolio, IPS, and distribution objectives.</p>
+        <div class="contact-links">
+          <div><strong>General</strong><span>info@msc.xyz</span></div>
+          <div><strong>Foundations</strong><span>foundations@msc.xyz</span></div>
+          <div><strong>Options Desk</strong><span>options@msc.xyz</span></div>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <div class="field">
+          <label>Name</label>
+          <input type="text" name="name" required />
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email" required />
+        </div>
+        <div class="field">
+          <label>Organization</label>
+          <input type="text" name="org" />
+        </div>
+        <div class="field">
+          <label>Message</label>
+          <textarea name="message" rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Get in touch</button>
+        <p class="fine-print">By submitting you agree to the <a href="#">terms and conditions</a> of Mosaic.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <svg class="logo-svg" viewBox="0 0 178 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mosaic Capital">
+          <rect x="7" y="0" width="5" height="5" fill="white"/>
+          <rect x="14" y="0" width="5" height="5" fill="white"/>
+          <rect x="0" y="7" width="5" height="5" fill="white"/>
+          <rect x="7" y="7" width="5" height="5" fill="white"/>
+          <rect x="14" y="7" width="5" height="5" fill="white"/>
+          <rect x="21" y="7" width="5" height="5" fill="white"/>
+          <rect x="0" y="14" width="5" height="5" fill="white"/>
+          <rect x="7" y="14" width="5" height="5" fill="white"/>
+          <rect x="14" y="14" width="5" height="5" fill="white"/>
+          <rect x="21" y="14" width="5" height="5" fill="white"/>
+          <rect x="7" y="21" width="5" height="5" fill="white"/>
+          <rect x="14" y="21" width="5" height="5" fill="white"/>
+          <text x="36" y="20" font-family="'Inter',-apple-system,sans-serif" font-size="20" font-weight="800" fill="white" letter-spacing="0.5">MOSAIC</text>
+          <text x="163" y="9" font-family="'Inter',sans-serif" font-size="7" font-weight="400" fill="white">&#8482;</text>
+        </svg>
+        <p>Regulated investment solutions for crypto foundations. CIMA registered, Cayman Islands. SEC registered RIA.</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="#programs">Programs</a>
+        <a href="#services">Services</a>
+        <a href="#options">Options Desk</a>
+        <a href="#rfq">RFQ Process</a>
+        <a href="#team">Team</a>
+        <a href="treasury.html">White Paper</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>Mosaic 2025 &middot; All Rights Reserved</p>
+      <p class="disc">Mosaic Capital Inc. is incorporated in the Cayman Islands and registered with CIMA. Mosaic is a US-registered RIA with the SEC. This website is for informational purposes only and does not constitute investment advice. Past performance is not indicative of future results.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
